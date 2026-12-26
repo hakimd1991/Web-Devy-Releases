@@ -4,6 +4,7 @@
 
 | الإصدار | التاريخ | تنزيل APK |
 |---|---|---|
+| 1.1.20 | 2026-12-26 | [⬇️ تنزيل](https://github.com/hakimd1991/Web-Devy-Releases/releases/download/tailorsaas-v1.1.20/TailorSaaS-1.1.20.apk) |
 | 1.1.19 | 2026-12-23 | [⬇️ تنزيل](https://github.com/hakimd1991/Web-Devy-Releases/releases/download/tailorsaas-v1.1.19/TailorSaaS-1.1.19.apk) |
 | 1.1.18 | 2026-12-21 | [⬇️ تنزيل](https://github.com/hakimd1991/Web-Devy-Releases/releases/download/tailorsaas-v1.1.18/TailorSaaS-1.1.18.apk) |
 | 1.1.17 | 2026-12-21 | [⬇️ تنزيل](https://github.com/hakimd1991/Web-Devy-Releases/releases/download/tailorsaas-v1.1.17/TailorSaaS-1.1.17.apk) |
